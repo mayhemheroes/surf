@@ -1,0 +1,6 @@
+project: surf
+target: fuzz_surf_awsu
+cmds:
+  - cmd: /mayhem/fuzz_surf_awsu
+    libfuzzer: true
+    timeout: 20
